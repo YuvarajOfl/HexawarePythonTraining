@@ -14,7 +14,7 @@ class Programs:
     def div(self, a, b):
         if b == 0:
             return "Error: Cannot divide by zero"
-        return a / b
+        return a / b 
 
     def mod(self, a, b):
         if b == 0:
