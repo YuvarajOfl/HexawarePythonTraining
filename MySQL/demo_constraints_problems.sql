@@ -25,7 +25,7 @@ USE ConstraintsTrainingDB;
 #Check active database
 SELECT DATABASE() AS active_database;
 
-
+ 
 #Show tables
 SHOW TABLES;
 
